@@ -1,0 +1,10 @@
+{
+  "buses": [
+    {"id": "b1", "operator": "KPN", "start_time": "08:00"},
+    {"id": "b2", "operator": "Freshbus", "start_time": "08:15"},
+    {"id": "b3", "operator": "Flixbus", "start_time": "08:20"},
+    {"id": "b4", "operator": "KPN", "start_time": "09:00"},
+    {"id": "b5", "operator": "KPN", "start_time": "09:10"},
+    {"id": "b6", "operator": "Freshbus", "start_time": "10:00"}
+  ]
+}
